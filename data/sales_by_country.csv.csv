@@ -1,0 +1,961 @@
+﻿order_month;country;currency;product_id;product_name;category;units_sold;unit_price_local;discount_pct;revenue_local;fx_to_sek;revenue_sek;sales_channel
+2025-01-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;107;1474.32;0.00;157752.24;0.10;14986.46;Online
+2025-01-01;France;EUR;P002;Relaxed Fit Jeans;Denim;103;4937.47;0.00;508559.41;0.10;48313.14;Store
+2025-01-01;France;EUR;P003;Linen Blend Shirt;Shirts;74;3948.00;10.00;262936.80;0.10;24979.00;Store
+2025-01-01;France;EUR;P004;Knitted Cardigan;Knitwear;70;4442.74;10.00;279892.62;0.10;26589.80;Online
+2025-01-01;France;EUR;P005;Straight Leg Trousers;Trousers;78;3948.00;0.00;307944.00;0.10;29254.68;Store
+2025-01-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;57;8895.37;0.00;507036.09;0.10;48168.43;Store
+2025-01-01;France;EUR;P007;Ribbed Tank Top;Basics;117;979.58;5.00;108880.32;0.10;10343.63;Store
+2025-01-01;France;EUR;P008;Midi Summer Dress;Dresses;84;4937.47;0.00;414747.48;0.10;39401.01;Store
+2025-01-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;153;1756.63;0.00;268764.39;0.10;25532.62;Store
+2025-01-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;126;5882.95;0.00;741251.70;0.10;70418.91;Store
+2025-01-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;140;4704.00;20.00;526848.00;0.10;50050.56;Online
+2025-01-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;81;5293.47;0.00;428771.07;0.10;40733.25;Online
+2025-01-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;102;4704.00;0.00;479808.00;0.10;45581.76;Online
+2025-01-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;73;10598.74;0.00;773708.02;0.10;73502.26;Store
+2025-01-01;Germany;EUR;P007;Ribbed Tank Top;Basics;112;1167.16;0.00;130721.92;0.10;12418.58;Store
+2025-01-01;Germany;EUR;P008;Midi Summer Dress;Dresses;111;5882.95;0.00;653007.45;0.10;62035.71;Online
+2025-01-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;76;1380.21;0.00;104895.96;0.10;9965.12;Online
+2025-01-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;61;4622.32;15.00;239667.29;0.10;22768.39;Store
+2025-01-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;57;3696.00;20.00;168537.60;0.10;16011.07;Store
+2025-01-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;63;4159.16;0.00;262027.08;0.10;24892.57;Online
+2025-01-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;54;3696.00;15.00;169646.40;0.10;16116.41;Store
+2025-01-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;30;8327.58;0.00;249827.40;0.10;23733.60;Store
+2025-01-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;75;917.05;15.00;58461.94;0.10;5553.88;Store
+2025-01-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;60;4622.32;0.00;277339.20;0.10;26347.22;Store
+2025-01-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;127;149.00;0.00;18923.00;1.00;18923.00;Store
+2025-01-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;102;499.00;0.00;50898.00;1.00;50898.00;Store
+2025-01-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;75;399.00;10.00;26932.50;1.00;26932.50;Online
+2025-01-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;60;449.00;0.00;26940.00;1.00;26940.00;Store
+2025-01-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;78;399.00;15.00;26453.70;1.00;26453.70;Store
+2025-01-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;42;899.00;5.00;35870.10;1.00;35870.10;Online
+2025-01-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;115;99.00;5.00;10815.75;1.00;10815.75;Store
+2025-01-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;71;499.00;20.00;28343.20;1.00;28343.20;Store
+2025-01-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;164;1962.44;0.00;321840.16;0.08;26390.89;Online
+2025-01-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;105;6572.20;10.00;621072.90;0.08;50927.98;Store
+2025-01-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;69;5255.12;10.00;326342.95;0.08;26760.12;Store
+2025-01-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;73;5913.66;0.00;431697.18;0.08;35399.17;Online
+2025-01-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;79;5255.12;0.00;415154.48;0.08;34042.67;Store
+2025-01-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;54;11840.49;5.00;607417.14;0.08;49808.21;Store
+2025-01-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;133;1303.90;0.00;173418.70;0.08;14220.33;Online
+2025-01-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;87;6572.20;0.00;571781.40;0.08;46886.07;Store
+2025-02-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;165;1474.32;0.00;243262.80;0.10;23109.97;Online
+2025-02-01;France;EUR;P002;Relaxed Fit Jeans;Denim;114;4937.47;15.00;478440.84;0.10;45451.88;Online
+2025-02-01;France;EUR;P003;Linen Blend Shirt;Shirts;66;3948.00;10.00;234511.20;0.10;22278.56;Store
+2025-02-01;France;EUR;P004;Knitted Cardigan;Knitwear;71;4442.74;0.00;315434.54;0.10;29966.28;Online
+2025-02-01;France;EUR;P005;Straight Leg Trousers;Trousers;99;3948.00;0.00;390852.00;0.10;37130.94;Store
+2025-02-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;36;8895.37;0.00;320233.32;0.10;30422.17;Store
+2025-02-01;France;EUR;P007;Ribbed Tank Top;Basics;85;979.58;0.00;83264.30;0.10;7910.11;Store
+2025-02-01;France;EUR;P008;Midi Summer Dress;Dresses;95;4937.47;10.00;422153.68;0.10;40104.60;Online
+2025-02-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;111;1756.63;0.00;194985.93;0.10;18523.66;Online
+2025-02-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;106;5882.95;0.00;623592.70;0.10;59241.31;Online
+2025-02-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;112;4704.00;15.00;447820.80;0.10;42542.98;Online
+2025-02-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;75;5293.47;0.00;397010.25;0.10;37715.97;Store
+2025-02-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;98;4704.00;10.00;414892.80;0.10;39414.82;Store
+2025-02-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;73;10598.74;15.00;657651.82;0.10;62476.92;Online
+2025-02-01;Germany;EUR;P007;Ribbed Tank Top;Basics;111;1167.16;5.00;123077.02;0.10;11692.32;Online
+2025-02-01;Germany;EUR;P008;Midi Summer Dress;Dresses;90;5882.95;10.00;476518.95;0.10;45269.30;Online
+2025-02-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;88;1380.21;0.00;121458.48;0.10;11538.56;Store
+2025-02-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;75;4622.32;20.00;277339.20;0.10;26347.22;Online
+2025-02-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;52;3696.00;0.00;192192.00;0.10;18258.24;Store
+2025-02-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;55;4159.16;0.00;228753.80;0.10;21731.61;Online
+2025-02-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;62;3696.00;20.00;183321.60;0.10;17415.55;Store
+2025-02-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;33;8327.58;10.00;247329.13;0.10;23496.27;Store
+2025-02-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;71;917.05;0.00;65110.55;0.10;6185.50;Online
+2025-02-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;55;4622.32;10.00;228804.84;0.10;21736.46;Online
+2025-02-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;150;149.00;5.00;21232.50;1.00;21232.50;Online
+2025-02-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;86;499.00;0.00;42914.00;1.00;42914.00;Store
+2025-02-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;80;399.00;0.00;31920.00;1.00;31920.00;Online
+2025-02-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;54;449.00;0.00;24246.00;1.00;24246.00;Store
+2025-02-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;69;399.00;0.00;27531.00;1.00;27531.00;Store
+2025-02-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;45;899.00;20.00;32364.00;1.00;32364.00;Store
+2025-02-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;101;99.00;0.00;9999.00;1.00;9999.00;Store
+2025-02-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;121;499.00;20.00;48303.20;1.00;48303.20;Store
+2025-02-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;158;1962.44;0.00;310065.52;0.08;25425.37;Store
+2025-02-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;98;6572.20;20.00;515260.48;0.08;42251.36;Online
+2025-02-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;77;5255.12;0.00;404644.24;0.08;33180.83;Store
+2025-02-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;79;5913.66;10.00;420461.23;0.08;34477.82;Store
+2025-02-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;85;5255.12;0.00;446685.20;0.08;36628.19;Online
+2025-02-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;57;11840.49;5.00;641162.53;0.08;52575.33;Online
+2025-02-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;121;1303.90;10.00;141994.71;0.08;11643.57;Online
+2025-02-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;74;6572.20;0.00;486342.80;0.08;39880.11;Online
+2025-03-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;136;1474.32;0.00;200507.52;0.10;19048.21;Store
+2025-03-01;France;EUR;P002;Relaxed Fit Jeans;Denim;98;4937.47;20.00;387097.65;0.10;36774.28;Store
+2025-03-01;France;EUR;P003;Linen Blend Shirt;Shirts;114;3948.00;0.00;450072.00;0.10;42756.84;Store
+2025-03-01;France;EUR;P004;Knitted Cardigan;Knitwear;107;4442.74;5.00;451604.52;0.10;42902.43;Store
+2025-03-01;France;EUR;P005;Straight Leg Trousers;Trousers;86;3948.00;5.00;322551.60;0.10;30642.40;Online
+2025-03-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;67;8895.37;0.00;595989.79;0.10;56619.03;Store
+2025-03-01;France;EUR;P007;Ribbed Tank Top;Basics;115;979.58;5.00;107019.12;0.10;10166.82;Online
+2025-03-01;France;EUR;P008;Midi Summer Dress;Dresses;125;4937.47;0.00;617183.75;0.10;58632.46;Store
+2025-03-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;175;1756.63;0.00;307410.25;0.10;29203.97;Online
+2025-03-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;124;5882.95;0.00;729485.80;0.10;69301.15;Online
+2025-03-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;117;4704.00;5.00;522849.60;0.10;49670.71;Store
+2025-03-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;107;5293.47;0.00;566401.29;0.10;53808.12;Store
+2025-03-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;101;4704.00;0.00;475104.00;0.10;45134.88;Online
+2025-03-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;112;10598.74;0.00;1187058.88;0.10;112770.59;Store
+2025-03-01;Germany;EUR;P007;Ribbed Tank Top;Basics;157;1167.16;0.00;183244.12;0.10;17408.19;Online
+2025-03-01;Germany;EUR;P008;Midi Summer Dress;Dresses;122;5882.95;0.00;717719.90;0.10;68183.39;Store
+2025-03-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;107;1380.21;20.00;118145.98;0.10;11223.87;Store
+2025-03-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;100;4622.32;10.00;416008.80;0.10;39520.84;Store
+2025-03-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;56;3696.00;0.00;206976.00;0.10;19662.72;Store
+2025-03-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;55;4159.16;5.00;217316.11;0.10;20645.03;Online
+2025-03-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;83;3696.00;5.00;291429.60;0.10;27685.81;Store
+2025-03-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;46;8327.58;10.00;344761.81;0.10;32752.37;Store
+2025-03-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;116;917.05;5.00;101058.91;0.10;9600.60;Store
+2025-03-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;78;4622.32;0.00;360540.96;0.10;34251.39;Online
+2025-03-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;129;149.00;5.00;18259.95;1.00;18259.95;Store
+2025-03-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;136;499.00;0.00;67864.00;1.00;67864.00;Online
+2025-03-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;96;399.00;5.00;36388.80;1.00;36388.80;Store
+2025-03-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;59;449.00;0.00;26491.00;1.00;26491.00;Online
+2025-03-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;70;399.00;10.00;25137.00;1.00;25137.00;Online
+2025-03-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;44;899.00;5.00;37578.20;1.00;37578.20;Online
+2025-03-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;144;99.00;0.00;14256.00;1.00;14256.00;Online
+2025-03-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;98;499.00;0.00;48902.00;1.00;48902.00;Online
+2025-03-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;163;1962.44;20.00;255902.18;0.08;20983.98;Online
+2025-03-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;131;6572.20;15.00;731814.47;0.08;60008.79;Store
+2025-03-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;88;5255.12;10.00;416205.50;0.08;34128.85;Store
+2025-03-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;84;5913.66;0.00;496747.44;0.08;40733.29;Store
+2025-03-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;101;5255.12;15.00;451152.05;0.08;36994.47;Store
+2025-03-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;60;11840.49;5.00;674907.93;0.08;55342.45;Online
+2025-03-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;122;1303.90;0.00;159075.80;0.08;13044.22;Store
+2025-03-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;135;6572.20;0.00;887247.00;0.08;72754.25;Online
+2025-04-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;185;1474.32;5.00;259111.74;0.10;24615.62;Store
+2025-04-01;France;EUR;P002;Relaxed Fit Jeans;Denim;98;4937.47;10.00;435484.85;0.10;41371.06;Online
+2025-04-01;France;EUR;P003;Linen Blend Shirt;Shirts;85;3948.00;10.00;302022.00;0.10;28692.09;Store
+2025-04-01;France;EUR;P004;Knitted Cardigan;Knitwear;67;4442.74;0.00;297663.58;0.10;28278.04;Store
+2025-04-01;France;EUR;P005;Straight Leg Trousers;Trousers;102;3948.00;15.00;342291.60;0.10;32517.70;Store
+2025-04-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;69;8895.37;0.00;613780.53;0.10;58309.15;Online
+2025-04-01;France;EUR;P007;Ribbed Tank Top;Basics;104;979.58;0.00;101876.32;0.10;9678.25;Store
+2025-04-01;France;EUR;P008;Midi Summer Dress;Dresses;95;4937.47;5.00;445606.67;0.10;42332.63;Online
+2025-04-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;203;1756.63;15.00;303106.51;0.10;28795.12;Store
+2025-04-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;98;5882.95;5.00;547702.65;0.10;52031.75;Store
+2025-04-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;115;4704.00;0.00;540960.00;0.10;51391.20;Store
+2025-04-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;86;5293.47;0.00;455238.42;0.10;43247.65;Store
+2025-04-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;127;4704.00;15.00;507796.80;0.10;48240.70;Store
+2025-04-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;59;10598.74;20.00;500260.53;0.10;47524.75;Store
+2025-04-01;Germany;EUR;P007;Ribbed Tank Top;Basics;143;1167.16;15.00;141868.30;0.10;13477.49;Online
+2025-04-01;Germany;EUR;P008;Midi Summer Dress;Dresses;125;5882.95;0.00;735368.75;0.10;69860.03;Store
+2025-04-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;140;1380.21;0.00;193229.40;0.10;18356.79;Store
+2025-04-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;97;4622.32;5.00;425946.79;0.10;40464.95;Store
+2025-04-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;73;3696.00;0.00;269808.00;0.10;25631.76;Store
+2025-04-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;87;4159.16;0.00;361846.92;0.10;34375.46;Online
+2025-04-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;74;3696.00;0.00;273504.00;0.10;25982.88;Store
+2025-04-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;48;8327.58;5.00;379737.65;0.10;36075.08;Store
+2025-04-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;82;917.05;0.00;75198.10;0.10;7143.82;Store
+2025-04-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;62;4622.32;0.00;286583.84;0.10;27225.46;Store
+2025-04-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;146;149.00;0.00;21754.00;1.00;21754.00;Store
+2025-04-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;114;499.00;0.00;56886.00;1.00;56886.00;Store
+2025-04-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;87;399.00;0.00;34713.00;1.00;34713.00;Online
+2025-04-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;76;449.00;0.00;34124.00;1.00;34124.00;Online
+2025-04-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;103;399.00;0.00;41097.00;1.00;41097.00;Store
+2025-04-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;70;899.00;5.00;59783.50;1.00;59783.50;Store
+2025-04-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;118;99.00;0.00;11682.00;1.00;11682.00;Online
+2025-04-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;112;499.00;10.00;50299.20;1.00;50299.20;Store
+2025-04-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;177;1962.44;0.00;347351.88;0.08;28482.85;Online
+2025-04-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;121;6572.20;0.00;795236.20;0.08;65209.37;Store
+2025-04-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;107;5255.12;0.00;562297.84;0.08;46108.42;Online
+2025-04-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;105;5913.66;5.00;589887.58;0.08;48370.78;Store
+2025-04-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;81;5255.12;15.00;361815.01;0.08;29668.83;Online
+2025-04-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;73;11840.49;20.00;691484.62;0.08;56701.74;Store
+2025-04-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;160;1303.90;15.00;177330.40;0.08;14541.09;Online
+2025-04-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;94;6572.20;0.00;617786.80;0.08;50658.52;Store
+2025-05-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;193;1474.32;0.00;284543.76;0.10;27031.66;Online
+2025-05-01;France;EUR;P002;Relaxed Fit Jeans;Denim;89;4937.47;15.00;373519.61;0.10;35484.36;Store
+2025-05-01;France;EUR;P003;Linen Blend Shirt;Shirts;95;3948.00;5.00;356307.00;0.10;33849.17;Store
+2025-05-01;France;EUR;P004;Knitted Cardigan;Knitwear;94;4442.74;0.00;417617.56;0.10;39673.67;Store
+2025-05-01;France;EUR;P005;Straight Leg Trousers;Trousers;113;3948.00;15.00;379205.40;0.10;36024.51;Store
+2025-05-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;67;8895.37;15.00;506591.32;0.10;48126.18;Store
+2025-05-01;France;EUR;P007;Ribbed Tank Top;Basics;127;979.58;5.00;118186.33;0.10;11227.70;Store
+2025-05-01;France;EUR;P008;Midi Summer Dress;Dresses;86;4937.47;0.00;424622.42;0.10;40339.13;Store
+2025-05-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;223;1756.63;15.00;332969.22;0.10;31632.08;Online
+2025-05-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;139;5882.95;0.00;817730.05;0.10;77684.35;Online
+2025-05-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;142;4704.00;10.00;601171.20;0.10;57111.26;Online
+2025-05-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;83;5293.47;15.00;373454.31;0.10;35478.16;Online
+2025-05-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;147;4704.00;5.00;656913.60;0.10;62406.79;Online
+2025-05-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;50;10598.74;20.00;423949.60;0.10;40275.21;Store
+2025-05-01;Germany;EUR;P007;Ribbed Tank Top;Basics;178;1167.16;0.00;207754.48;0.10;19736.68;Store
+2025-05-01;Germany;EUR;P008;Midi Summer Dress;Dresses;103;5882.95;0.00;605943.85;0.10;57564.67;Store
+2025-05-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;106;1380.21;0.00;146302.26;0.10;13898.71;Store
+2025-05-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;89;4622.32;0.00;411386.48;0.10;39081.72;Online
+2025-05-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;83;3696.00;0.00;306768.00;0.10;29142.96;Store
+2025-05-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;75;4159.16;0.00;311937.00;0.10;29634.01;Store
+2025-05-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;77;3696.00;0.00;284592.00;0.10;27036.24;Store
+2025-05-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;50;8327.58;20.00;333103.20;0.10;31644.80;Store
+2025-05-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;123;917.05;10.00;101517.43;0.10;9644.16;Store
+2025-05-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;54;4622.32;20.00;199684.22;0.10;18970.00;Store
+2025-05-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;203;149.00;0.00;30247.00;1.00;30247.00;Store
+2025-05-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;114;499.00;10.00;51197.40;1.00;51197.40;Store
+2025-05-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;93;399.00;0.00;37107.00;1.00;37107.00;Store
+2025-05-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;100;449.00;0.00;44900.00;1.00;44900.00;Store
+2025-05-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;143;399.00;0.00;57057.00;1.00;57057.00;Store
+2025-05-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;60;899.00;20.00;43152.00;1.00;43152.00;Store
+2025-05-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;120;99.00;10.00;10692.00;1.00;10692.00;Online
+2025-05-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;85;499.00;0.00;42415.00;1.00;42415.00;Online
+2025-05-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;173;1962.44;0.00;339502.12;0.08;27839.17;Store
+2025-05-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;141;6572.20;0.00;926680.20;0.08;75987.78;Store
+2025-05-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;138;5255.12;5.00;688946.23;0.08;56493.59;Store
+2025-05-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;123;5913.66;0.00;727380.18;0.08;59645.17;Store
+2025-05-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;104;5255.12;0.00;546532.48;0.08;44815.66;Store
+2025-05-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;73;11840.49;0.00;864355.77;0.08;70877.17;Online
+2025-05-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;125;1303.90;15.00;138539.38;0.08;11360.23;Online
+2025-05-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;90;6572.20;0.00;591498.00;0.08;48502.84;Store
+2025-06-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;147;1474.32;0.00;216725.04;0.10;20588.88;Online
+2025-06-01;France;EUR;P002;Relaxed Fit Jeans;Denim;111;4937.47;5.00;520656.21;0.10;49462.34;Online
+2025-06-01;France;EUR;P003;Linen Blend Shirt;Shirts;101;3948.00;20.00;318998.40;0.10;30304.85;Store
+2025-06-01;France;EUR;P004;Knitted Cardigan;Knitwear;86;4442.74;0.00;382075.64;0.10;36297.19;Store
+2025-06-01;France;EUR;P005;Straight Leg Trousers;Trousers;85;3948.00;0.00;335580.00;0.10;31880.10;Store
+2025-06-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;65;8895.37;10.00;520379.15;0.10;49436.02;Store
+2025-06-01;France;EUR;P007;Ribbed Tank Top;Basics;152;979.58;0.00;148896.16;0.10;14145.14;Online
+2025-06-01;France;EUR;P008;Midi Summer Dress;Dresses;131;4937.47;0.00;646808.57;0.10;61446.81;Store
+2025-06-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;239;1756.63;15.00;356859.38;0.10;33901.64;Online
+2025-06-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;121;5882.95;0.00;711836.95;0.10;67624.51;Online
+2025-06-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;138;4704.00;10.00;584236.80;0.10;55502.50;Store
+2025-06-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;109;5293.47;10.00;519289.41;0.10;49332.49;Store
+2025-06-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;145;4704.00;0.00;682080.00;0.10;64797.60;Store
+2025-06-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;82;10598.74;0.00;869096.68;0.10;82564.18;Store
+2025-06-01;Germany;EUR;P007;Ribbed Tank Top;Basics;164;1167.16;0.00;191414.24;0.10;18184.35;Store
+2025-06-01;Germany;EUR;P008;Midi Summer Dress;Dresses;135;5882.95;5.00;754488.34;0.10;71676.39;Online
+2025-06-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;142;1380.21;5.00;186190.33;0.10;17688.08;Store
+2025-06-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;94;4622.32;0.00;434498.08;0.10;41277.32;Store
+2025-06-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;99;3696.00;5.00;347608.80;0.10;33022.84;Store
+2025-06-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;70;4159.16;10.00;262027.08;0.10;24892.57;Online
+2025-06-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;96;3696.00;0.00;354816.00;0.10;33707.52;Store
+2025-06-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;50;8327.58;0.00;416379.00;0.10;39556.00;Store
+2025-06-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;128;917.05;20.00;93905.92;0.10;8921.06;Online
+2025-06-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;77;4622.32;0.00;355918.64;0.10;33812.27;Online
+2025-06-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;137;149.00;0.00;20413.00;1.00;20413.00;Store
+2025-06-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;98;499.00;5.00;46456.90;1.00;46456.90;Store
+2025-06-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;128;399.00;20.00;40857.60;1.00;40857.60;Online
+2025-06-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;123;449.00;10.00;49704.30;1.00;49704.30;Online
+2025-06-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;79;399.00;0.00;31521.00;1.00;31521.00;Store
+2025-06-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;60;899.00;20.00;43152.00;1.00;43152.00;Store
+2025-06-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;101;99.00;0.00;9999.00;1.00;9999.00;Store
+2025-06-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;131;499.00;5.00;62100.55;1.00;62100.55;Store
+2025-06-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;130;1962.44;0.00;255117.20;0.08;20919.61;Store
+2025-06-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;130;6572.20;5.00;811666.70;0.08;66556.67;Store
+2025-06-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;111;5255.12;15.00;495820.57;0.08;40657.29;Online
+2025-06-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;119;5913.66;0.00;703725.54;0.08;57705.49;Store
+2025-06-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;136;5255.12;20.00;571757.06;0.08;46884.08;Online
+2025-06-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;73;11840.49;0.00;864355.77;0.08;70877.17;Store
+2025-06-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;120;1303.90;0.00;156468.00;0.08;12830.38;Store
+2025-06-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;169;6572.20;0.00;1110701.80;0.08;91077.55;Online
+2025-07-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;239;1474.32;0.00;352362.48;0.10;33474.44;Store
+2025-07-01;France;EUR;P002;Relaxed Fit Jeans;Denim;163;4937.47;0.00;804807.61;0.10;76456.72;Online
+2025-07-01;France;EUR;P003;Linen Blend Shirt;Shirts;92;3948.00;0.00;363216.00;0.10;34505.52;Store
+2025-07-01;France;EUR;P004;Knitted Cardigan;Knitwear;83;4442.74;0.00;368747.42;0.10;35031.00;Online
+2025-07-01;France;EUR;P005;Straight Leg Trousers;Trousers;154;3948.00;5.00;577592.40;0.10;54871.28;Online
+2025-07-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;76;8895.37;15.00;574640.90;0.10;54590.89;Store
+2025-07-01;France;EUR;P007;Ribbed Tank Top;Basics;126;979.58;0.00;123427.08;0.10;11725.57;Online
+2025-07-01;France;EUR;P008;Midi Summer Dress;Dresses;97;4937.47;0.00;478934.59;0.10;45498.79;Store
+2025-07-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;158;1756.63;0.00;277547.54;0.10;26367.02;Store
+2025-07-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;208;5882.95;0.00;1223653.60;0.10;116247.09;Store
+2025-07-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;115;4704.00;0.00;540960.00;0.10;51391.20;Store
+2025-07-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;130;5293.47;0.00;688151.10;0.10;65374.35;Online
+2025-07-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;150;4704.00;0.00;705600.00;0.10;67032.00;Online
+2025-07-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;103;10598.74;0.00;1091670.22;0.10;103708.67;Store
+2025-07-01;Germany;EUR;P007;Ribbed Tank Top;Basics;220;1167.16;5.00;243936.44;0.10;23173.96;Store
+2025-07-01;Germany;EUR;P008;Midi Summer Dress;Dresses;110;5882.95;0.00;647124.50;0.10;61476.83;Store
+2025-07-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;104;1380.21;0.00;143541.84;0.10;13636.47;Store
+2025-07-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;118;4622.32;15.00;463618.70;0.10;44043.78;Online
+2025-07-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;73;3696.00;5.00;256317.60;0.10;24350.17;Store
+2025-07-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;83;4159.16;10.00;310689.25;0.10;29515.48;Store
+2025-07-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;86;3696.00;20.00;254284.80;0.10;24157.06;Store
+2025-07-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;57;8327.58;0.00;474672.06;0.10;45093.85;Store
+2025-07-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;119;917.05;0.00;109128.95;0.10;10367.25;Online
+2025-07-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;95;4622.32;0.00;439120.40;0.10;41716.44;Store
+2025-07-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;145;149.00;0.00;21605.00;1.00;21605.00;Online
+2025-07-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;117;499.00;0.00;58383.00;1.00;58383.00;Store
+2025-07-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;121;399.00;5.00;45865.05;1.00;45865.05;Online
+2025-07-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;104;449.00;0.00;46696.00;1.00;46696.00;Store
+2025-07-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;106;399.00;0.00;42294.00;1.00;42294.00;Store
+2025-07-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;67;899.00;0.00;60233.00;1.00;60233.00;Store
+2025-07-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;108;99.00;0.00;10692.00;1.00;10692.00;Store
+2025-07-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;93;499.00;0.00;46407.00;1.00;46407.00;Online
+2025-07-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;264;1962.44;0.00;518084.16;0.08;42482.90;Store
+2025-07-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;124;6572.20;0.00;814952.80;0.08;66826.13;Store
+2025-07-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;102;5255.12;5.00;509221.13;0.08;41756.13;Store
+2025-07-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;134;5913.66;10.00;713187.40;0.08;58481.37;Online
+2025-07-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;139;5255.12;5.00;693938.60;0.08;56902.97;Online
+2025-07-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;88;11840.49;0.00;1041963.12;0.08;85440.98;Online
+2025-07-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;173;1303.90;0.00;225574.70;0.08;18497.13;Online
+2025-07-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;119;6572.20;10.00;703882.62;0.08;57718.37;Store
+2025-08-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;112;1474.32;15.00;140355.26;0.10;13333.75;Store
+2025-08-01;France;EUR;P002;Relaxed Fit Jeans;Denim;110;4937.47;0.00;543121.70;0.10;51596.56;Online
+2025-08-01;France;EUR;P003;Linen Blend Shirt;Shirts;96;3948.00;15.00;322156.80;0.10;30604.90;Store
+2025-08-01;France;EUR;P004;Knitted Cardigan;Knitwear;82;4442.74;0.00;364304.68;0.10;34608.94;Online
+2025-08-01;France;EUR;P005;Straight Leg Trousers;Trousers;113;3948.00;10.00;401511.60;0.10;38143.60;Store
+2025-08-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;86;8895.37;20.00;612001.46;0.10;58140.14;Online
+2025-08-01;France;EUR;P007;Ribbed Tank Top;Basics;133;979.58;0.00;130284.14;0.10;12376.99;Online
+2025-08-01;France;EUR;P008;Midi Summer Dress;Dresses;92;4937.47;0.00;454247.24;0.10;43153.49;Store
+2025-08-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;283;1756.63;0.00;497126.29;0.10;47227.00;Store
+2025-08-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;149;5882.95;0.00;876559.55;0.10;83273.16;Online
+2025-08-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;210;4704.00;5.00;938448.00;0.10;89152.56;Store
+2025-08-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;138;5293.47;20.00;584399.09;0.10;55517.91;Store
+2025-08-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;153;4704.00;0.00;719712.00;0.10;68372.64;Store
+2025-08-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;83;10598.74;0.00;879695.42;0.10;83571.06;Store
+2025-08-01;Germany;EUR;P007;Ribbed Tank Top;Basics;126;1167.16;20.00;117649.73;0.10;11176.72;Online
+2025-08-01;Germany;EUR;P008;Midi Summer Dress;Dresses;108;5882.95;10.00;571822.74;0.10;54323.16;Store
+2025-08-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;138;1380.21;0.00;190468.98;0.10;18094.55;Store
+2025-08-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;110;4622.32;15.00;432186.92;0.10;41057.76;Online
+2025-08-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;84;3696.00;0.00;310464.00;0.10;29494.08;Online
+2025-08-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;68;4159.16;20.00;226258.30;0.10;21494.54;Store
+2025-08-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;73;3696.00;0.00;269808.00;0.10;25631.76;Store
+2025-08-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;49;8327.58;0.00;408051.42;0.10;38764.88;Store
+2025-08-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;106;917.05;0.00;97207.30;0.10;9234.69;Store
+2025-08-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;100;4622.32;20.00;369785.60;0.10;35129.63;Online
+2025-08-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;161;149.00;20.00;19191.20;1.00;19191.20;Online
+2025-08-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;141;499.00;15.00;59805.15;1.00;59805.15;Store
+2025-08-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;78;399.00;0.00;31122.00;1.00;31122.00;Store
+2025-08-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;88;449.00;0.00;39512.00;1.00;39512.00;Store
+2025-08-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;119;399.00;10.00;42732.90;1.00;42732.90;Store
+2025-08-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;79;899.00;0.00;71021.00;1.00;71021.00;Store
+2025-08-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;113;99.00;10.00;10068.30;1.00;10068.30;Online
+2025-08-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;127;499.00;10.00;57035.70;1.00;57035.70;Online
+2025-08-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;163;1962.44;0.00;319877.72;0.08;26229.97;Online
+2025-08-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;124;6572.20;0.00;814952.80;0.08;66826.13;Online
+2025-08-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;116;5255.12;0.00;609593.92;0.08;49986.70;Store
+2025-08-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;104;5913.66;0.00;615020.64;0.08;50431.69;Online
+2025-08-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;115;5255.12;0.00;604338.80;0.08;49555.78;Store
+2025-08-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;72;11840.49;15.00;724637.99;0.08;59420.32;Store
+2025-08-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;126;1303.90;20.00;131433.12;0.08;10777.52;Online
+2025-08-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;125;6572.20;0.00;821525.00;0.08;67365.05;Store
+2025-09-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;160;1474.32;5.00;224096.64;0.10;21289.18;Store
+2025-09-01;France;EUR;P002;Relaxed Fit Jeans;Denim;124;4937.47;0.00;612246.28;0.10;58163.40;Online
+2025-09-01;France;EUR;P003;Linen Blend Shirt;Shirts;116;3948.00;10.00;412171.20;0.10;39156.26;Store
+2025-09-01;France;EUR;P004;Knitted Cardigan;Knitwear;73;4442.74;5.00;308104.02;0.10;29269.88;Online
+2025-09-01;France;EUR;P005;Straight Leg Trousers;Trousers;92;3948.00;0.00;363216.00;0.10;34505.52;Online
+2025-09-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;64;8895.37;15.00;483908.13;0.10;45971.27;Online
+2025-09-01;France;EUR;P007;Ribbed Tank Top;Basics;139;979.58;10.00;122545.46;0.10;11641.82;Store
+2025-09-01;France;EUR;P008;Midi Summer Dress;Dresses;70;4937.47;0.00;345622.90;0.10;32834.18;Store
+2025-09-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;202;1756.63;0.00;354839.26;0.10;33709.73;Store
+2025-09-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;117;5882.95;5.00;653889.89;0.10;62119.54;Online
+2025-09-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;93;4704.00;0.00;437472.00;0.10;41559.84;Online
+2025-09-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;124;5293.47;0.00;656390.28;0.10;62357.08;Online
+2025-09-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;118;4704.00;0.00;555072.00;0.10;52731.84;Store
+2025-09-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;65;10598.74;10.00;620026.29;0.10;58902.50;Store
+2025-09-01;Germany;EUR;P007;Ribbed Tank Top;Basics;147;1167.16;5.00;162993.89;0.10;15484.42;Store
+2025-09-01;Germany;EUR;P008;Midi Summer Dress;Dresses;134;5882.95;0.00;788315.30;0.10;74889.95;Online
+2025-09-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;136;1380.21;20.00;150166.85;0.10;14265.85;Store
+2025-09-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;77;4622.32;0.00;355918.64;0.10;33812.27;Store
+2025-09-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;70;3696.00;5.00;245784.00;0.10;23349.48;Store
+2025-09-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;74;4159.16;15.00;261611.16;0.10;24853.06;Online
+2025-09-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;85;3696.00;0.00;314160.00;0.10;29845.20;Store
+2025-09-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;41;8327.58;0.00;341430.78;0.10;32435.92;Store
+2025-09-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;104;917.05;15.00;81067.22;0.10;7701.39;Store
+2025-09-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;62;4622.32;10.00;257925.46;0.10;24502.92;Store
+2025-09-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;154;149.00;0.00;22946.00;1.00;22946.00;Online
+2025-09-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;118;499.00;0.00;58882.00;1.00;58882.00;Store
+2025-09-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;98;399.00;5.00;37146.90;1.00;37146.90;Store
+2025-09-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;83;449.00;0.00;37267.00;1.00;37267.00;Online
+2025-09-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;56;399.00;10.00;20109.60;1.00;20109.60;Store
+2025-09-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;43;899.00;0.00;38657.00;1.00;38657.00;Store
+2025-09-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;97;99.00;0.00;9603.00;1.00;9603.00;Online
+2025-09-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;85;499.00;5.00;40294.25;1.00;40294.25;Store
+2025-09-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;187;1962.44;15.00;311929.84;0.08;25578.25;Online
+2025-09-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;96;6572.20;15.00;536291.52;0.08;43975.90;Store
+2025-09-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;111;5255.12;0.00;583318.32;0.08;47832.10;Store
+2025-09-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;108;5913.66;20.00;510940.22;0.08;41897.10;Online
+2025-09-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;130;5255.12;0.00;683165.60;0.08;56019.58;Store
+2025-09-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;75;11840.49;0.00;888036.75;0.08;72819.01;Store
+2025-09-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;157;1303.90;5.00;194476.68;0.08;15947.09;Online
+2025-09-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;102;6572.20;0.00;670364.40;0.08;54969.88;Online
+2025-10-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;150;1474.32;15.00;187975.80;0.10;17857.70;Online
+2025-10-01;France;EUR;P002;Relaxed Fit Jeans;Denim;109;4937.47;15.00;457456.60;0.10;43458.38;Store
+2025-10-01;France;EUR;P003;Linen Blend Shirt;Shirts;91;3948.00;10.00;323341.20;0.10;30717.41;Online
+2025-10-01;France;EUR;P004;Knitted Cardigan;Knitwear;86;4442.74;10.00;343868.08;0.10;32667.47;Online
+2025-10-01;France;EUR;P005;Straight Leg Trousers;Trousers;100;3948.00;0.00;394800.00;0.10;37506.00;Store
+2025-10-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;82;8895.37;0.00;729420.34;0.10;69294.93;Online
+2025-10-01;France;EUR;P007;Ribbed Tank Top;Basics;119;979.58;10.00;104913.02;0.10;9966.74;Online
+2025-10-01;France;EUR;P008;Midi Summer Dress;Dresses;110;4937.47;0.00;543121.70;0.10;51596.56;Online
+2025-10-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;306;1756.63;20.00;430023.02;0.10;40852.19;Store
+2025-10-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;147;5882.95;0.00;864793.65;0.10;82155.40;Store
+2025-10-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;120;4704.00;15.00;479808.00;0.10;45581.76;Store
+2025-10-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;88;5293.47;15.00;395951.56;0.10;37615.40;Online
+2025-10-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;119;4704.00;5.00;531787.20;0.10;50519.78;Store
+2025-10-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;89;10598.74;5.00;896123.47;0.10;85131.73;Store
+2025-10-01;Germany;EUR;P007;Ribbed Tank Top;Basics;197;1167.16;0.00;229930.52;0.10;21843.40;Store
+2025-10-01;Germany;EUR;P008;Midi Summer Dress;Dresses;149;5882.95;0.00;876559.55;0.10;83273.16;Store
+2025-10-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;140;1380.21;0.00;193229.40;0.10;18356.79;Store
+2025-10-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;90;4622.32;5.00;395208.36;0.10;37544.79;Store
+2025-10-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;73;3696.00;15.00;229336.80;0.10;21787.00;Store
+2025-10-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;45;4159.16;0.00;187162.20;0.10;17780.41;Online
+2025-10-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;71;3696.00;0.00;262416.00;0.10;24929.52;Store
+2025-10-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;41;8327.58;5.00;324359.24;0.10;30814.13;Store
+2025-10-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;131;917.05;0.00;120133.55;0.10;11412.69;Online
+2025-10-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;65;4622.32;0.00;300450.80;0.10;28542.83;Online
+2025-10-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;214;149.00;0.00;31886.00;1.00;31886.00;Online
+2025-10-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;107;499.00;0.00;53393.00;1.00;53393.00;Online
+2025-10-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;94;399.00;0.00;37506.00;1.00;37506.00;Online
+2025-10-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;76;449.00;15.00;29005.40;1.00;29005.40;Online
+2025-10-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;91;399.00;0.00;36309.00;1.00;36309.00;Store
+2025-10-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;73;899.00;0.00;65627.00;1.00;65627.00;Store
+2025-10-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;100;99.00;0.00;9900.00;1.00;9900.00;Store
+2025-10-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;82;499.00;0.00;40918.00;1.00;40918.00;Store
+2025-10-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;188;1962.44;0.00;368938.72;0.08;30252.98;Store
+2025-10-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;104;6572.20;10.00;615157.92;0.08;50442.95;Store
+2025-10-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;91;5255.12;0.00;478215.92;0.08;39213.71;Online
+2025-10-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;122;5913.66;10.00;649319.87;0.08;53244.23;Store
+2025-10-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;104;5255.12;0.00;546532.48;0.08;44815.66;Store
+2025-10-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;82;11840.49;0.00;970920.18;0.08;79615.45;Store
+2025-10-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;121;1303.90;0.00;157771.90;0.08;12937.30;Online
+2025-10-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;99;6572.20;10.00;585583.02;0.08;48017.81;Online
+2025-11-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;196;1474.32;20.00;231173.38;0.10;21961.47;Store
+2025-11-01;France;EUR;P002;Relaxed Fit Jeans;Denim;136;4937.47;0.00;671495.92;0.10;63792.11;Store
+2025-11-01;France;EUR;P003;Linen Blend Shirt;Shirts;150;3948.00;0.00;592200.00;0.10;56259.00;Store
+2025-11-01;France;EUR;P004;Knitted Cardigan;Knitwear;97;4442.74;0.00;430945.78;0.10;40939.85;Online
+2025-11-01;France;EUR;P005;Straight Leg Trousers;Trousers;122;3948.00;0.00;481656.00;0.10;45757.32;Online
+2025-11-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;91;8895.37;0.00;809478.67;0.10;76900.47;Online
+2025-11-01;France;EUR;P007;Ribbed Tank Top;Basics;149;979.58;10.00;131361.68;0.10;12479.36;Online
+2025-11-01;France;EUR;P008;Midi Summer Dress;Dresses;111;4937.47;20.00;438447.34;0.10;41652.50;Store
+2025-11-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;208;1756.63;0.00;365379.04;0.10;34711.01;Online
+2025-11-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;142;5882.95;0.00;835378.90;0.10;79361.00;Online
+2025-11-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;144;4704.00;15.00;575769.60;0.10;54698.11;Online
+2025-11-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;122;5293.47;0.00;645803.34;0.10;61351.32;Online
+2025-11-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;161;4704.00;5.00;719476.80;0.10;68350.30;Online
+2025-11-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;94;10598.74;20.00;797025.25;0.10;75717.40;Online
+2025-11-01;Germany;EUR;P007;Ribbed Tank Top;Basics;160;1167.16;0.00;186745.60;0.10;17740.83;Store
+2025-11-01;Germany;EUR;P008;Midi Summer Dress;Dresses;131;5882.95;15.00;655066.48;0.10;62231.32;Store
+2025-11-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;161;1380.21;0.00;222213.81;0.10;21110.31;Store
+2025-11-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;100;4622.32;20.00;369785.60;0.10;35129.63;Store
+2025-11-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;89;3696.00;0.00;328944.00;0.10;31249.68;Store
+2025-11-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;88;4159.16;0.00;366006.08;0.10;34770.58;Store
+2025-11-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;66;3696.00;0.00;243936.00;0.10;23173.92;Store
+2025-11-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;59;8327.58;10.00;442194.50;0.10;42008.48;Online
+2025-11-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;121;917.05;0.00;110963.05;0.10;10541.49;Store
+2025-11-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;99;4622.32;0.00;457609.68;0.10;43472.92;Store
+2025-11-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;153;149.00;10.00;20517.30;1.00;20517.30;Store
+2025-11-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;115;499.00;0.00;57385.00;1.00;57385.00;Online
+2025-11-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;116;399.00;0.00;46284.00;1.00;46284.00;Store
+2025-11-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;89;449.00;0.00;39961.00;1.00;39961.00;Online
+2025-11-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;91;399.00;15.00;30862.65;1.00;30862.65;Store
+2025-11-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;79;899.00;15.00;60367.85;1.00;60367.85;Store
+2025-11-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;174;99.00;20.00;13780.80;1.00;13780.80;Online
+2025-11-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;160;499.00;5.00;75848.00;1.00;75848.00;Online
+2025-11-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;260;1962.44;0.00;510234.40;0.08;41839.22;Store
+2025-11-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;132;6572.20;0.00;867530.40;0.08;71137.49;Online
+2025-11-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;117;5255.12;5.00;584106.59;0.08;47896.74;Store
+2025-11-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;109;5913.66;20.00;515671.15;0.08;42285.03;Store
+2025-11-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;136;5255.12;0.00;714696.32;0.08;58605.10;Store
+2025-11-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;85;11840.49;0.00;1006441.65;0.08;82528.22;Online
+2025-11-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;224;1303.90;15.00;248262.56;0.08;20357.53;Store
+2025-11-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;181;6572.20;0.00;1189568.20;0.08;97544.59;Store
+2025-12-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;242;1474.32;0.00;356785.44;0.10;33894.62;Online
+2025-12-01;France;EUR;P002;Relaxed Fit Jeans;Denim;128;4937.47;0.00;631996.16;0.10;60039.64;Store
+2025-12-01;France;EUR;P003;Linen Blend Shirt;Shirts;149;3948.00;15.00;500014.20;0.10;47501.35;Store
+2025-12-01;France;EUR;P004;Knitted Cardigan;Knitwear;127;4442.74;20.00;451382.38;0.10;42881.33;Online
+2025-12-01;France;EUR;P005;Straight Leg Trousers;Trousers;142;3948.00;0.00;560616.00;0.10;53258.52;Store
+2025-12-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;89;8895.37;20.00;633350.34;0.10;60168.28;Store
+2025-12-01;France;EUR;P007;Ribbed Tank Top;Basics;111;979.58;0.00;108733.38;0.10;10329.67;Store
+2025-12-01;France;EUR;P008;Midi Summer Dress;Dresses;105;4937.47;0.00;518434.35;0.10;49251.26;Online
+2025-12-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;256;1756.63;0.00;449697.28;0.10;42721.24;Store
+2025-12-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;231;5882.95;0.00;1358961.45;0.10;129101.34;Store
+2025-12-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;160;4704.00;5.00;715008.00;0.10;67925.76;Online
+2025-12-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;174;5293.47;0.00;921063.78;0.10;87501.06;Online
+2025-12-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;164;4704.00;0.00;771456.00;0.10;73288.32;Online
+2025-12-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;89;10598.74;20.00;754630.29;0.10;71689.88;Store
+2025-12-01;Germany;EUR;P007;Ribbed Tank Top;Basics;233;1167.16;20.00;217558.62;0.10;20668.07;Online
+2025-12-01;Germany;EUR;P008;Midi Summer Dress;Dresses;192;5882.95;15.00;960097.44;0.10;91209.26;Store
+2025-12-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;135;1380.21;10.00;167695.52;0.10;15931.07;Store
+2025-12-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;104;4622.32;5.00;456685.22;0.10;43385.10;Online
+2025-12-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;105;3696.00;0.00;388080.00;0.10;36867.60;Store
+2025-12-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;100;4159.16;0.00;415916.00;0.10;39512.02;Store
+2025-12-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;81;3696.00;0.00;299376.00;0.10;28440.72;Online
+2025-12-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;62;8327.58;0.00;516309.96;0.10;49049.45;Online
+2025-12-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;148;917.05;15.00;115364.89;0.10;10959.66;Store
+2025-12-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;105;4622.32;0.00;485343.60;0.10;46107.64;Store
+2025-12-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;139;149.00;0.00;20711.00;1.00;20711.00;Store
+2025-12-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;110;499.00;15.00;46656.50;1.00;46656.50;Online
+2025-12-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;102;399.00;15.00;34593.30;1.00;34593.30;Online
+2025-12-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;74;449.00;10.00;29903.40;1.00;29903.40;Store
+2025-12-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;119;399.00;20.00;37984.80;1.00;37984.80;Store
+2025-12-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;95;899.00;0.00;85405.00;1.00;85405.00;Store
+2025-12-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;134;99.00;10.00;11939.40;1.00;11939.40;Store
+2025-12-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;137;499.00;0.00;68363.00;1.00;68363.00;Store
+2025-12-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;203;1962.44;0.00;398375.32;0.08;32666.78;Online
+2025-12-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;154;6572.20;20.00;809695.04;0.08;66394.99;Store
+2025-12-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;148;5255.12;10.00;699981.98;0.08;57398.52;Online
+2025-12-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;128;5913.66;0.00;756948.48;0.08;62069.78;Store
+2025-12-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;119;5255.12;0.00;625359.28;0.08;51279.46;Online
+2025-12-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;125;11840.49;0.00;1480061.25;0.08;121365.02;Store
+2025-12-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;176;1303.90;5.00;218012.08;0.08;17876.99;Store
+2025-12-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;142;6572.20;0.00;933252.40;0.08;76526.70;Store
+2026-01-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;148;1474.32;10.00;196379.42;0.10;18656.04;Online
+2026-01-01;France;EUR;P002;Relaxed Fit Jeans;Denim;117;4937.47;0.00;577683.99;0.10;54879.98;Online
+2026-01-01;France;EUR;P003;Linen Blend Shirt;Shirts;87;3948.00;0.00;343476.00;0.10;32630.22;Online
+2026-01-01;France;EUR;P004;Knitted Cardigan;Knitwear;72;4442.74;10.00;287889.55;0.10;27349.51;Online
+2026-01-01;France;EUR;P005;Straight Leg Trousers;Trousers;74;3948.00;10.00;262936.80;0.10;24979.00;Store
+2026-01-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;63;8895.37;0.00;560408.31;0.10;53238.79;Store
+2026-01-01;France;EUR;P007;Ribbed Tank Top;Basics;105;979.58;0.00;102855.90;0.10;9771.31;Online
+2026-01-01;France;EUR;P008;Midi Summer Dress;Dresses;89;4937.47;0.00;439434.83;0.10;41746.31;Online
+2026-01-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;173;1756.63;0.00;303896.99;0.10;28870.21;Store
+2026-01-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;104;5882.95;0.00;611826.80;0.10;58123.55;Store
+2026-01-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;113;4704.00;5.00;504974.40;0.10;47972.57;Online
+2026-01-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;97;5293.47;0.00;513466.59;0.10;48779.33;Store
+2026-01-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;142;4704.00;15.00;567772.80;0.10;53938.42;Store
+2026-01-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;66;10598.74;15.00;594589.31;0.10;56485.98;Store
+2026-01-01;Germany;EUR;P007;Ribbed Tank Top;Basics;136;1167.16;0.00;158733.76;0.10;15079.71;Store
+2026-01-01;Germany;EUR;P008;Midi Summer Dress;Dresses;166;5882.95;5.00;927741.21;0.10;88135.41;Online
+2026-01-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;106;1380.21;0.00;146302.26;0.10;13898.71;Online
+2026-01-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;78;4622.32;0.00;360540.96;0.10;34251.39;Online
+2026-01-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;47;3696.00;0.00;173712.00;0.10;16502.64;Store
+2026-01-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;54;4159.16;0.00;224594.64;0.10;21336.49;Store
+2026-01-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;50;3696.00;20.00;147840.00;0.10;14044.80;Store
+2026-01-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;41;8327.58;15.00;290216.16;0.10;27570.54;Store
+2026-01-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;105;917.05;0.00;96290.25;0.10;9147.57;Online
+2026-01-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;50;4622.32;0.00;231116.00;0.10;21956.02;Store
+2026-01-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;185;149.00;15.00;23430.25;1.00;23430.25;Store
+2026-01-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;117;499.00;0.00;58383.00;1.00;58383.00;Online
+2026-01-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;92;399.00;20.00;29366.40;1.00;29366.40;Online
+2026-01-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;71;449.00;0.00;31879.00;1.00;31879.00;Online
+2026-01-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;103;399.00;5.00;39042.15;1.00;39042.15;Store
+2026-01-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;59;899.00;0.00;53041.00;1.00;53041.00;Store
+2026-01-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;121;99.00;20.00;9583.20;1.00;9583.20;Online
+2026-01-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;74;499.00;0.00;36926.00;1.00;36926.00;Store
+2026-01-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;162;1962.44;5.00;302019.52;0.08;24765.60;Store
+2026-01-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;97;6572.20;0.00;637503.40;0.08;52275.28;Store
+2026-01-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;93;5255.12;10.00;439853.54;0.08;36067.99;Store
+2026-01-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;69;5913.66;10.00;367238.29;0.08;30113.54;Online
+2026-01-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;116;5255.12;5.00;579114.22;0.08;47487.37;Store
+2026-01-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;59;11840.49;0.00;698588.91;0.08;57284.29;Online
+2026-01-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;100;1303.90;0.00;130390.00;0.08;10691.98;Online
+2026-01-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;108;6572.20;0.00;709797.60;0.08;58203.40;Store
+2026-02-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;107;1474.32;0.00;157752.24;0.10;14986.46;Store
+2026-02-01;France;EUR;P002;Relaxed Fit Jeans;Denim;105;4937.47;10.00;466590.91;0.10;44326.14;Store
+2026-02-01;France;EUR;P003;Linen Blend Shirt;Shirts;76;3948.00;0.00;300048.00;0.10;28504.56;Online
+2026-02-01;France;EUR;P004;Knitted Cardigan;Knitwear;75;4442.74;0.00;333205.50;0.10;31654.52;Store
+2026-02-01;France;EUR;P005;Straight Leg Trousers;Trousers;92;3948.00;0.00;363216.00;0.10;34505.52;Store
+2026-02-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;56;8895.37;0.00;498140.72;0.10;47323.37;Online
+2026-02-01;France;EUR;P007;Ribbed Tank Top;Basics;111;979.58;10.00;97860.04;0.10;9296.70;Online
+2026-02-01;France;EUR;P008;Midi Summer Dress;Dresses;90;4937.47;15.00;377716.46;0.10;35883.06;Store
+2026-02-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;151;1756.63;0.00;265251.13;0.10;25198.86;Online
+2026-02-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;138;5882.95;0.00;811847.10;0.10;77125.47;Store
+2026-02-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;104;4704.00;5.00;464755.20;0.10;44151.74;Store
+2026-02-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;81;5293.47;0.00;428771.07;0.10;40733.25;Store
+2026-02-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;109;4704.00;0.00;512736.00;0.10;48709.92;Store
+2026-02-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;67;10598.74;10.00;639104.02;0.10;60714.88;Store
+2026-02-01;Germany;EUR;P007;Ribbed Tank Top;Basics;138;1167.16;15.00;136907.87;0.10;13006.25;Online
+2026-02-01;Germany;EUR;P008;Midi Summer Dress;Dresses;110;5882.95;5.00;614768.28;0.10;58402.99;Store
+2026-02-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;131;1380.21;0.00;180807.51;0.10;17176.71;Store
+2026-02-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;60;4622.32;5.00;263472.24;0.10;25029.86;Store
+2026-02-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;61;3696.00;10.00;202910.40;0.10;19276.49;Store
+2026-02-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;43;4159.16;0.00;178843.88;0.10;16990.17;Store
+2026-02-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;62;3696.00;10.00;206236.80;0.10;19592.50;Store
+2026-02-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;28;8327.58;0.00;233172.24;0.10;22151.36;Online
+2026-02-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;85;917.05;0.00;77949.25;0.10;7405.18;Store
+2026-02-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;65;4622.32;10.00;270405.72;0.10;25688.54;Store
+2026-02-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;130;149.00;5.00;18401.50;1.00;18401.50;Store
+2026-02-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;124;499.00;0.00;61876.00;1.00;61876.00;Store
+2026-02-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;57;399.00;20.00;18194.40;1.00;18194.40;Store
+2026-02-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;67;449.00;0.00;30083.00;1.00;30083.00;Store
+2026-02-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;77;399.00;5.00;29186.85;1.00;29186.85;Store
+2026-02-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;37;899.00;5.00;31599.85;1.00;31599.85;Online
+2026-02-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;109;99.00;0.00;10791.00;1.00;10791.00;Online
+2026-02-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;74;499.00;0.00;36926.00;1.00;36926.00;Store
+2026-02-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;154;1962.44;0.00;302215.76;0.08;24781.69;Store
+2026-02-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;116;6572.20;0.00;762375.20;0.08;62514.77;Store
+2026-02-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;68;5255.12;0.00;357348.16;0.08;29302.55;Online
+2026-02-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;71;5913.66;0.00;419869.86;0.08;34429.33;Store
+2026-02-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;74;5255.12;5.00;369434.94;0.08;30293.67;Store
+2026-02-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;62;11840.49;0.00;734110.38;0.08;60197.05;Store
+2026-02-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;126;1303.90;0.00;164291.40;0.08;13471.89;Store
+2026-02-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;95;6572.20;0.00;624359.00;0.08;51197.44;Store
+2026-03-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;122;1474.32;0.00;179867.04;0.10;17087.37;Store
+2026-03-01;France;EUR;P002;Relaxed Fit Jeans;Denim;133;4937.47;0.00;656683.51;0.10;62384.93;Store
+2026-03-01;France;EUR;P003;Linen Blend Shirt;Shirts;85;3948.00;10.00;302022.00;0.10;28692.09;Store
+2026-03-01;France;EUR;P004;Knitted Cardigan;Knitwear;85;4442.74;5.00;358751.25;0.10;34081.37;Store
+2026-03-01;France;EUR;P005;Straight Leg Trousers;Trousers;77;3948.00;0.00;303996.00;0.10;28879.62;Online
+2026-03-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;49;8895.37;0.00;435873.13;0.10;41407.95;Store
+2026-03-01;France;EUR;P007;Ribbed Tank Top;Basics;129;979.58;0.00;126365.82;0.10;12004.75;Online
+2026-03-01;France;EUR;P008;Midi Summer Dress;Dresses;109;4937.47;0.00;538184.23;0.10;51127.50;Store
+2026-03-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;148;1756.63;5.00;246982.18;0.10;23463.31;Store
+2026-03-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;123;5882.95;0.00;723602.85;0.10;68742.27;Online
+2026-03-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;98;4704.00;5.00;437942.40;0.10;41604.53;Store
+2026-03-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;98;5293.47;0.00;518760.06;0.10;49282.21;Store
+2026-03-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;126;4704.00;0.00;592704.00;0.10;56306.88;Store
+2026-03-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;70;10598.74;10.00;667720.62;0.10;63433.46;Online
+2026-03-01;Germany;EUR;P007;Ribbed Tank Top;Basics;127;1167.16;10.00;133406.39;0.10;12673.61;Store
+2026-03-01;Germany;EUR;P008;Midi Summer Dress;Dresses;102;5882.95;0.00;600060.90;0.10;57005.79;Store
+2026-03-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;103;1380.21;0.00;142161.63;0.10;13505.35;Store
+2026-03-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;78;4622.32;0.00;360540.96;0.10;34251.39;Store
+2026-03-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;64;3696.00;0.00;236544.00;0.10;22471.68;Store
+2026-03-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;78;4159.16;5.00;308193.76;0.10;29278.41;Store
+2026-03-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;106;3696.00;5.00;372187.20;0.10;35357.78;Online
+2026-03-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;38;8327.58;5.00;300625.64;0.10;28559.44;Store
+2026-03-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;81;917.05;0.00;74281.05;0.10;7056.70;Store
+2026-03-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;63;4622.32;0.00;291206.16;0.10;27664.59;Store
+2026-03-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;173;149.00;10.00;23199.30;1.00;23199.30;Store
+2026-03-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;99;499.00;0.00;49401.00;1.00;49401.00;Store
+2026-03-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;65;399.00;10.00;23341.50;1.00;23341.50;Store
+2026-03-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;117;449.00;0.00;52533.00;1.00;52533.00;Store
+2026-03-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;120;399.00;20.00;38304.00;1.00;38304.00;Online
+2026-03-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;59;899.00;15.00;45084.85;1.00;45084.85;Online
+2026-03-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;105;99.00;0.00;10395.00;1.00;10395.00;Store
+2026-03-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;95;499.00;0.00;47405.00;1.00;47405.00;Store
+2026-03-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;244;1962.44;0.00;478835.36;0.08;39264.50;Online
+2026-03-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;101;6572.20;10.00;597412.98;0.08;48987.86;Store
+2026-03-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;70;5255.12;0.00;367858.40;0.08;30164.39;Store
+2026-03-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;88;5913.66;5.00;494381.98;0.08;40539.32;Online
+2026-03-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;103;5255.12;10.00;487149.62;0.08;39946.27;Online
+2026-03-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;74;11840.49;0.00;876196.26;0.08;71848.09;Store
+2026-03-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;141;1303.90;20.00;147079.92;0.08;12060.55;Online
+2026-03-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;121;6572.20;0.00;795236.20;0.08;65209.37;Online
+2026-04-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;138;1474.32;0.00;203456.16;0.10;19328.34;Online
+2026-04-01;France;EUR;P002;Relaxed Fit Jeans;Denim;133;4937.47;15.00;558180.98;0.10;53027.19;Store
+2026-04-01;France;EUR;P003;Linen Blend Shirt;Shirts;70;3948.00;10.00;248724.00;0.10;23628.78;Store
+2026-04-01;France;EUR;P004;Knitted Cardigan;Knitwear;85;4442.74;0.00;377632.90;0.10;35875.13;Online
+2026-04-01;France;EUR;P005;Straight Leg Trousers;Trousers;105;3948.00;0.00;414540.00;0.10;39381.30;Online
+2026-04-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;69;8895.37;5.00;583091.50;0.10;55393.69;Online
+2026-04-01;France;EUR;P007;Ribbed Tank Top;Basics;156;979.58;0.00;152814.48;0.10;14517.38;Store
+2026-04-01;France;EUR;P008;Midi Summer Dress;Dresses;116;4937.47;0.00;572746.52;0.10;54410.92;Online
+2026-04-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;199;1756.63;0.00;349569.37;0.10;33209.09;Store
+2026-04-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;107;5882.95;0.00;629475.65;0.10;59800.19;Store
+2026-04-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;118;4704.00;20.00;444057.60;0.10;42185.47;Online
+2026-04-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;112;5293.47;0.00;592868.64;0.10;56322.52;Store
+2026-04-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;118;4704.00;10.00;499564.80;0.10;47458.66;Online
+2026-04-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;86;10598.74;0.00;911491.64;0.10;86591.71;Store
+2026-04-01;Germany;EUR;P007;Ribbed Tank Top;Basics;192;1167.16;20.00;179275.78;0.10;17031.20;Online
+2026-04-01;Germany;EUR;P008;Midi Summer Dress;Dresses;136;5882.95;0.00;800081.20;0.10;76007.71;Online
+2026-04-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;142;1380.21;15.00;166591.35;0.10;15826.18;Online
+2026-04-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;85;4622.32;15.00;333962.62;0.10;31726.45;Store
+2026-04-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;76;3696.00;0.00;280896.00;0.10;26685.12;Store
+2026-04-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;62;4159.16;5.00;244974.52;0.10;23272.58;Store
+2026-04-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;57;3696.00;0.00;210672.00;0.10;20013.84;Store
+2026-04-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;61;8327.58;0.00;507982.38;0.10;48258.33;Online
+2026-04-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;126;917.05;10.00;103993.47;0.10;9879.38;Online
+2026-04-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;57;4622.32;5.00;250298.63;0.10;23778.37;Store
+2026-04-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;231;149.00;0.00;34419.00;1.00;34419.00;Store
+2026-04-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;99;499.00;10.00;44460.90;1.00;44460.90;Store
+2026-04-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;118;399.00;5.00;44727.90;1.00;44727.90;Store
+2026-04-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;67;449.00;0.00;30083.00;1.00;30083.00;Store
+2026-04-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;118;399.00;0.00;47082.00;1.00;47082.00;Store
+2026-04-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;40;899.00;20.00;28768.00;1.00;28768.00;Store
+2026-04-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;148;99.00;20.00;11721.60;1.00;11721.60;Store
+2026-04-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;101;499.00;0.00;50399.00;1.00;50399.00;Online
+2026-04-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;162;1962.44;20.00;254332.22;0.08;20855.24;Store
+2026-04-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;136;6572.20;5.00;849128.24;0.08;69628.52;Store
+2026-04-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;119;5255.12;0.00;625359.28;0.08;51279.46;Store
+2026-04-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;85;5913.66;0.00;502661.10;0.08;41218.21;Store
+2026-04-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;142;5255.12;20.00;596981.63;0.08;48952.49;Store
+2026-04-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;78;11840.49;0.00;923558.22;0.08;75731.77;Online
+2026-04-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;154;1303.90;5.00;190760.57;0.08;15642.37;Store
+2026-04-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;118;6572.20;0.00;775519.60;0.08;63592.61;Store
+2026-05-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;157;1474.32;15.00;196748.00;0.10;18691.06;Store
+2026-05-01;France;EUR;P002;Relaxed Fit Jeans;Denim;119;4937.47;0.00;587558.93;0.10;55818.10;Store
+2026-05-01;France;EUR;P003;Linen Blend Shirt;Shirts;113;3948.00;0.00;446124.00;0.10;42381.78;Online
+2026-05-01;France;EUR;P004;Knitted Cardigan;Knitwear;91;4442.74;0.00;404289.34;0.10;38407.49;Store
+2026-05-01;France;EUR;P005;Straight Leg Trousers;Trousers;104;3948.00;0.00;410592.00;0.10;39006.24;Store
+2026-05-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;55;8895.37;5.00;464783.08;0.10;44154.39;Online
+2026-05-01;France;EUR;P007;Ribbed Tank Top;Basics;147;979.58;0.00;143998.26;0.10;13679.83;Store
+2026-05-01;France;EUR;P008;Midi Summer Dress;Dresses;116;4937.47;10.00;515471.87;0.10;48969.83;Online
+2026-05-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;233;1756.63;0.00;409294.79;0.10;38883.01;Store
+2026-05-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;188;5882.95;5.00;1050694.87;0.10;99816.01;Store
+2026-05-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;154;4704.00;0.00;724416.00;0.10;68819.52;Store
+2026-05-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;102;5293.47;10.00;485940.55;0.10;46164.35;Store
+2026-05-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;163;4704.00;0.00;766752.00;0.10;72841.44;Online
+2026-05-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;78;10598.74;10.00;744031.55;0.10;70683.00;Online
+2026-05-01;Germany;EUR;P007;Ribbed Tank Top;Basics;200;1167.16;0.00;233432.00;0.10;22176.04;Store
+2026-05-01;Germany;EUR;P008;Midi Summer Dress;Dresses;123;5882.95;10.00;651242.56;0.10;61868.04;Online
+2026-05-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;125;1380.21;5.00;163899.94;0.10;15570.49;Online
+2026-05-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;98;4622.32;0.00;452987.36;0.10;43033.80;Store
+2026-05-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;64;3696.00;10.00;212889.60;0.10;20224.51;Store
+2026-05-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;77;4159.16;5.00;304242.55;0.10;28903.04;Store
+2026-05-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;88;3696.00;10.00;292723.20;0.10;27808.70;Store
+2026-05-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;48;8327.58;20.00;319779.07;0.10;30379.01;Online
+2026-05-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;97;917.05;0.00;88953.85;0.10;8450.62;Online
+2026-05-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;68;4622.32;20.00;251454.21;0.10;23888.15;Online
+2026-05-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;164;149.00;10.00;21992.40;1.00;21992.40;Store
+2026-05-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;136;499.00;0.00;67864.00;1.00;67864.00;Store
+2026-05-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;68;399.00;0.00;27132.00;1.00;27132.00;Online
+2026-05-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;70;449.00;0.00;31430.00;1.00;31430.00;Online
+2026-05-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;85;399.00;20.00;27132.00;1.00;27132.00;Online
+2026-05-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;70;899.00;0.00;62930.00;1.00;62930.00;Store
+2026-05-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;109;99.00;0.00;10791.00;1.00;10791.00;Store
+2026-05-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;97;499.00;15.00;41142.55;1.00;41142.55;Store
+2026-05-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;243;1962.44;0.00;476872.92;0.08;39103.58;Store
+2026-05-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;122;6572.20;5.00;761717.98;0.08;62460.87;Store
+2026-05-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;116;5255.12;5.00;579114.22;0.08;47487.37;Store
+2026-05-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;100;5913.66;0.00;591366.00;0.08;48492.01;Store
+2026-05-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;103;5255.12;0.00;541277.36;0.08;44384.74;Store
+2026-05-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;76;11840.49;0.00;899877.24;0.08;73789.93;Online
+2026-05-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;140;1303.90;0.00;182546.00;0.08;14968.77;Store
+2026-05-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;142;6572.20;20.00;746601.92;0.08;61221.36;Store
+2026-06-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;189;1474.32;0.00;278646.48;0.10;26471.42;Online
+2026-06-01;France;EUR;P002;Relaxed Fit Jeans;Denim;145;4937.47;0.00;715933.15;0.10;68013.65;Online
+2026-06-01;France;EUR;P003;Linen Blend Shirt;Shirts;117;3948.00;20.00;369532.80;0.10;35105.62;Store
+2026-06-01;France;EUR;P004;Knitted Cardigan;Knitwear;105;4442.74;0.00;466487.70;0.10;44316.33;Online
+2026-06-01;France;EUR;P005;Straight Leg Trousers;Trousers;128;3948.00;10.00;454809.60;0.10;43206.91;Store
+2026-06-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;77;8895.37;0.00;684943.49;0.10;65069.63;Store
+2026-06-01;France;EUR;P007;Ribbed Tank Top;Basics;176;979.58;0.00;172406.08;0.10;16378.58;Store
+2026-06-01;France;EUR;P008;Midi Summer Dress;Dresses;92;4937.47;20.00;363397.79;0.10;34522.79;Store
+2026-06-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;217;1756.63;0.00;381188.71;0.10;36212.93;Online
+2026-06-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;173;5882.95;0.00;1017750.35;0.10;96686.28;Store
+2026-06-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;167;4704.00;5.00;746289.60;0.10;70897.51;Online
+2026-06-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;154;5293.47;0.00;815194.38;0.10;77443.47;Store
+2026-06-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;132;4704.00;0.00;620928.00;0.10;58988.16;Store
+2026-06-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;104;10598.74;0.00;1102268.96;0.10;104715.55;Store
+2026-06-01;Germany;EUR;P007;Ribbed Tank Top;Basics;162;1167.16;0.00;189079.92;0.10;17962.59;Store
+2026-06-01;Germany;EUR;P008;Midi Summer Dress;Dresses;185;5882.95;0.00;1088345.75;0.10;103392.85;Store
+2026-06-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;108;1380.21;5.00;141609.55;0.10;13452.91;Online
+2026-06-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;99;4622.32;10.00;411848.71;0.10;39125.63;Store
+2026-06-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;73;3696.00;0.00;269808.00;0.10;25631.76;Online
+2026-06-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;86;4159.16;0.00;357687.76;0.10;33980.34;Store
+2026-06-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;93;3696.00;0.00;343728.00;0.10;32654.16;Store
+2026-06-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;58;8327.58;0.00;482999.64;0.10;45884.97;Store
+2026-06-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;134;917.05;0.00;122884.70;0.10;11674.05;Store
+2026-06-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;82;4622.32;0.00;379030.24;0.10;36007.87;Store
+2026-06-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;146;149.00;15.00;18490.90;1.00;18490.90;Online
+2026-06-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;103;499.00;20.00;41117.60;1.00;41117.60;Store
+2026-06-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;105;399.00;20.00;33516.00;1.00;33516.00;Online
+2026-06-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;98;449.00;0.00;44002.00;1.00;44002.00;Store
+2026-06-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;119;399.00;0.00;47481.00;1.00;47481.00;Store
+2026-06-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;71;899.00;0.00;63829.00;1.00;63829.00;Store
+2026-06-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;114;99.00;0.00;11286.00;1.00;11286.00;Store
+2026-06-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;118;499.00;0.00;58882.00;1.00;58882.00;Store
+2026-06-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;207;1962.44;10.00;365602.57;0.08;29979.41;Store
+2026-06-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;111;6572.20;10.00;656562.78;0.08;53838.15;Store
+2026-06-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;99;5255.12;0.00;520256.88;0.08;42661.06;Online
+2026-06-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;123;5913.66;0.00;727380.18;0.08;59645.17;Online
+2026-06-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;152;5255.12;0.00;798778.24;0.08;65499.82;Store
+2026-06-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;80;11840.49;0.00;947239.20;0.08;77673.61;Online
+2026-06-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;124;1303.90;0.00;161683.60;0.08;13258.06;Online
+2026-06-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;123;6572.20;0.00;808380.60;0.08;66287.21;Online
+2026-07-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;144;1474.32;0.00;212302.08;0.10;20168.70;Store
+2026-07-01;France;EUR;P002;Relaxed Fit Jeans;Denim;136;4937.47;0.00;671495.92;0.10;63792.11;Store
+2026-07-01;France;EUR;P003;Linen Blend Shirt;Shirts;115;3948.00;0.00;454020.00;0.10;43131.90;Store
+2026-07-01;France;EUR;P004;Knitted Cardigan;Knitwear;131;4442.74;0.00;581998.94;0.10;55289.90;Store
+2026-07-01;France;EUR;P005;Straight Leg Trousers;Trousers;132;3948.00;0.00;521136.00;0.10;49507.92;Store
+2026-07-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;88;8895.37;20.00;626234.05;0.10;59492.23;Store
+2026-07-01;France;EUR;P007;Ribbed Tank Top;Basics;214;979.58;5.00;199148.61;0.10;18919.12;Online
+2026-07-01;France;EUR;P008;Midi Summer Dress;Dresses;127;4937.47;0.00;627058.69;0.10;59570.58;Store
+2026-07-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;248;1756.63;0.00;435644.24;0.10;41386.20;Store
+2026-07-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;154;5882.95;20.00;724779.44;0.10;68854.05;Store
+2026-07-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;162;4704.00;0.00;762048.00;0.10;72394.56;Store
+2026-07-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;153;5293.47;0.00;809900.91;0.10;76940.59;Online
+2026-07-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;132;4704.00;20.00;496742.40;0.10;47190.53;Store
+2026-07-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;120;10598.74;0.00;1271848.80;0.10;120825.64;Store
+2026-07-01;Germany;EUR;P007;Ribbed Tank Top;Basics;245;1167.16;0.00;285954.20;0.10;27165.65;Store
+2026-07-01;Germany;EUR;P008;Midi Summer Dress;Dresses;141;5882.95;0.00;829495.95;0.10;78802.12;Online
+2026-07-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;116;1380.21;5.00;152099.14;0.10;14449.42;Store
+2026-07-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;108;4622.32;15.00;424328.98;0.10;40311.25;Store
+2026-07-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;93;3696.00;5.00;326541.60;0.10;31021.45;Online
+2026-07-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;118;4159.16;5.00;466241.84;0.10;44292.97;Store
+2026-07-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;79;3696.00;0.00;291984.00;0.10;27738.48;Store
+2026-07-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;51;8327.58;0.00;424706.58;0.10;40347.13;Store
+2026-07-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;120;917.05;0.00;110046.00;0.10;10454.37;Online
+2026-07-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;118;4622.32;10.00;490890.38;0.10;46634.59;Store
+2026-07-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;185;149.00;0.00;27565.00;1.00;27565.00;Store
+2026-07-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;139;499.00;15.00;58956.85;1.00;58956.85;Online
+2026-07-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;159;399.00;10.00;57096.90;1.00;57096.90;Store
+2026-07-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;89;449.00;0.00;39961.00;1.00;39961.00;Store
+2026-07-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;131;399.00;10.00;47042.10;1.00;47042.10;Store
+2026-07-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;71;899.00;20.00;51063.20;1.00;51063.20;Online
+2026-07-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;159;99.00;10.00;14166.90;1.00;14166.90;Online
+2026-07-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;101;499.00;10.00;45359.10;1.00;45359.10;Online
+2026-07-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;179;1962.44;0.00;351276.76;0.08;28804.69;Online
+2026-07-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;162;6572.20;0.00;1064696.40;0.08;87305.10;Store
+2026-07-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;140;5255.12;0.00;735716.80;0.08;60328.78;Store
+2026-07-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;168;5913.66;5.00;943820.14;0.08;77393.25;Online
+2026-07-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;115;5255.12;10.00;543904.92;0.08;44600.20;Store
+2026-07-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;83;11840.49;0.00;982760.67;0.08;80586.37;Online
+2026-07-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;192;1303.90;0.00;250348.80;0.08;20528.60;Online
+2026-07-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;118;6572.20;0.00;775519.60;0.08;63592.61;Store
+2026-08-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;189;1474.32;0.00;278646.48;0.10;26471.42;Store
+2026-08-01;France;EUR;P002;Relaxed Fit Jeans;Denim;185;4937.47;0.00;913431.95;0.10;86776.04;Store
+2026-08-01;France;EUR;P003;Linen Blend Shirt;Shirts;132;3948.00;0.00;521136.00;0.10;49507.92;Online
+2026-08-01;France;EUR;P004;Knitted Cardigan;Knitwear;69;4442.74;0.00;306549.06;0.10;29122.16;Store
+2026-08-01;France;EUR;P005;Straight Leg Trousers;Trousers;143;3948.00;0.00;564564.00;0.10;53633.58;Store
+2026-08-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;62;8895.37;0.00;551512.94;0.10;52393.73;Online
+2026-08-01;France;EUR;P007;Ribbed Tank Top;Basics;147;979.58;0.00;143998.26;0.10;13679.83;Store
+2026-08-01;France;EUR;P008;Midi Summer Dress;Dresses;182;4937.47;0.00;898619.54;0.10;85368.86;Store
+2026-08-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;215;1756.63;0.00;377675.45;0.10;35879.17;Store
+2026-08-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;172;5882.95;0.00;1011867.40;0.10;96127.40;Store
+2026-08-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;156;4704.00;0.00;733824.00;0.10;69713.28;Store
+2026-08-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;103;5293.47;0.00;545227.41;0.10;51796.60;Store
+2026-08-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;103;4704.00;5.00;460286.40;0.10;43727.21;Online
+2026-08-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;106;10598.74;0.00;1123466.44;0.10;106729.31;Store
+2026-08-01;Germany;EUR;P007;Ribbed Tank Top;Basics;195;1167.16;15.00;193456.77;0.10;18378.39;Online
+2026-08-01;Germany;EUR;P008;Midi Summer Dress;Dresses;171;5882.95;0.00;1005984.45;0.10;95568.52;Online
+2026-08-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;155;1380.21;5.00;203235.92;0.10;19307.41;Store
+2026-08-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;71;4622.32;0.00;328184.72;0.10;31177.55;Store
+2026-08-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;70;3696.00;0.00;258720.00;0.10;24578.40;Online
+2026-08-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;97;4159.16;5.00;383266.59;0.10;36410.33;Store
+2026-08-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;95;3696.00;10.00;316008.00;0.10;30020.76;Store
+2026-08-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;45;8327.58;0.00;374741.10;0.10;35600.40;Store
+2026-08-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;118;917.05;0.00;108211.90;0.10;10280.13;Store
+2026-08-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;114;4622.32;20.00;421555.58;0.10;40047.78;Store
+2026-08-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;192;149.00;0.00;28608.00;1.00;28608.00;Online
+2026-08-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;93;499.00;0.00;46407.00;1.00;46407.00;Online
+2026-08-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;121;399.00;20.00;38623.20;1.00;38623.20;Store
+2026-08-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;104;449.00;0.00;46696.00;1.00;46696.00;Store
+2026-08-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;87;399.00;0.00;34713.00;1.00;34713.00;Store
+2026-08-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;79;899.00;15.00;60367.85;1.00;60367.85;Store
+2026-08-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;120;99.00;0.00;11880.00;1.00;11880.00;Online
+2026-08-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;117;499.00;0.00;58383.00;1.00;58383.00;Online
+2026-08-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;234;1962.44;10.00;413289.86;0.08;33889.77;Online
+2026-08-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;170;6572.20;0.00;1117274.00;0.08;91616.47;Store
+2026-08-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;105;5255.12;0.00;551787.60;0.08;45246.58;Online
+2026-08-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;102;5913.66;15.00;512714.32;0.08;42042.57;Online
+2026-08-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;115;5255.12;0.00;604338.80;0.08;49555.78;Store
+2026-08-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;106;11840.49;0.00;1255091.94;0.08;102917.54;Store
+2026-08-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;168;1303.90;15.00;186196.92;0.08;15268.15;Online
+2026-08-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;159;6572.20;15.00;888232.83;0.08;72835.09;Store
+2026-09-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;165;1474.32;10.00;218936.52;0.10;20798.97;Store
+2026-09-01;France;EUR;P002;Relaxed Fit Jeans;Denim;100;4937.47;0.00;493747.00;0.10;46905.97;Online
+2026-09-01;France;EUR;P003;Linen Blend Shirt;Shirts;97;3948.00;15.00;325512.60;0.10;30923.70;Store
+2026-09-01;France;EUR;P004;Knitted Cardigan;Knitwear;79;4442.74;0.00;350976.46;0.10;33342.76;Store
+2026-09-01;France;EUR;P005;Straight Leg Trousers;Trousers;156;3948.00;0.00;615888.00;0.10;58509.36;Store
+2026-09-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;73;8895.37;15.00;551957.71;0.10;52435.98;Online
+2026-09-01;France;EUR;P007;Ribbed Tank Top;Basics;126;979.58;20.00;98741.66;0.10;9380.46;Store
+2026-09-01;France;EUR;P008;Midi Summer Dress;Dresses;100;4937.47;5.00;469059.65;0.10;44560.67;Store
+2026-09-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;226;1756.63;0.00;396998.38;0.10;37714.85;Store
+2026-09-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;107;5882.95;0.00;629475.65;0.10;59800.19;Online
+2026-09-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;129;4704.00;0.00;606816.00;0.10;57647.52;Store
+2026-09-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;107;5293.47;0.00;566401.29;0.10;53808.12;Store
+2026-09-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;141;4704.00;5.00;630100.80;0.10;59859.58;Store
+2026-09-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;85;10598.74;10.00;810803.61;0.10;77026.34;Store
+2026-09-01;Germany;EUR;P007;Ribbed Tank Top;Basics;184;1167.16;5.00;204019.57;0.10;19381.86;Online
+2026-09-01;Germany;EUR;P008;Midi Summer Dress;Dresses;139;5882.95;0.00;817730.05;0.10;77684.35;Store
+2026-09-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;112;1380.21;0.00;154583.52;0.10;14685.43;Online
+2026-09-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;73;4622.32;15.00;286814.96;0.10;27247.42;Online
+2026-09-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;62;3696.00;0.00;229152.00;0.10;21769.44;Online
+2026-09-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;65;4159.16;5.00;256828.13;0.10;24398.67;Online
+2026-09-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;78;3696.00;15.00;245044.80;0.10;23279.26;Online
+2026-09-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;52;8327.58;15.00;368079.04;0.10;34967.51;Store
+2026-09-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;103;917.05;5.00;89733.34;0.10;8524.67;Store
+2026-09-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;91;4622.32;0.00;420631.12;0.10;39959.96;Store
+2026-09-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;162;149.00;0.00;24138.00;1.00;24138.00;Online
+2026-09-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;130;499.00;0.00;64870.00;1.00;64870.00;Online
+2026-09-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;104;399.00;0.00;41496.00;1.00;41496.00;Online
+2026-09-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;83;449.00;0.00;37267.00;1.00;37267.00;Store
+2026-09-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;65;399.00;0.00;25935.00;1.00;25935.00;Store
+2026-09-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;61;899.00;10.00;49355.10;1.00;49355.10;Store
+2026-09-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;141;99.00;5.00;13261.05;1.00;13261.05;Online
+2026-09-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;110;499.00;20.00;43912.00;1.00;43912.00;Store
+2026-09-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;163;1962.44;0.00;319877.72;0.08;26229.97;Store
+2026-09-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;98;6572.20;10.00;579668.04;0.08;47532.78;Store
+2026-09-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;134;5255.12;5.00;668976.78;0.08;54856.10;Online
+2026-09-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;111;5913.66;15.00;557953.82;0.08;45752.21;Store
+2026-09-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;108;5255.12;0.00;567552.96;0.08;46539.34;Online
+2026-09-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;72;11840.49;0.00;852515.28;0.08;69906.25;Online
+2026-09-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;134;1303.90;0.00;174722.60;0.08;14327.25;Online
+2026-09-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;91;6572.20;0.00;598070.20;0.08;49041.76;Store
+2026-10-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;127;1474.32;5.00;177876.71;0.10;16898.29;Online
+2026-10-01;France;EUR;P002;Relaxed Fit Jeans;Denim;119;4937.47;10.00;528803.04;0.10;50236.29;Store
+2026-10-01;France;EUR;P003;Linen Blend Shirt;Shirts;108;3948.00;0.00;426384.00;0.10;40506.48;Store
+2026-10-01;France;EUR;P004;Knitted Cardigan;Knitwear;108;4442.74;15.00;407843.53;0.10;38745.14;Store
+2026-10-01;France;EUR;P005;Straight Leg Trousers;Trousers;112;3948.00;15.00;375849.60;0.10;35705.71;Store
+2026-10-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;88;8895.37;20.00;626234.05;0.10;59492.23;Store
+2026-10-01;France;EUR;P007;Ribbed Tank Top;Basics;143;979.58;5.00;133075.94;0.10;12642.21;Online
+2026-10-01;France;EUR;P008;Midi Summer Dress;Dresses;118;4937.47;0.00;582621.46;0.10;55349.04;Online
+2026-10-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;226;1756.63;5.00;377148.46;0.10;35829.10;Store
+2026-10-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;193;5882.95;0.00;1135409.35;0.10;107863.89;Store
+2026-10-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;121;4704.00;0.00;569184.00;0.10;54072.48;Online
+2026-10-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;122;5293.47;20.00;516642.67;0.10;49081.05;Online
+2026-10-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;121;4704.00;10.00;512265.60;0.10;48665.23;Store
+2026-10-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;91;10598.74;5.00;916261.07;0.10;87044.80;Store
+2026-10-01;Germany;EUR;P007;Ribbed Tank Top;Basics;230;1167.16;0.00;268446.80;0.10;25502.45;Store
+2026-10-01;Germany;EUR;P008;Midi Summer Dress;Dresses;132;5882.95;15.00;660066.99;0.10;62706.36;Online
+2026-10-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;161;1380.21;15.00;188881.74;0.10;17943.77;Store
+2026-10-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;98;4622.32;0.00;452987.36;0.10;43033.80;Store
+2026-10-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;94;3696.00;15.00;295310.40;0.10;28054.49;Online
+2026-10-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;84;4159.16;10.00;314432.50;0.10;29871.09;Store
+2026-10-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;87;3696.00;0.00;321552.00;0.10;30547.44;Store
+2026-10-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;64;8327.58;10.00;479668.61;0.10;45568.52;Store
+2026-10-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;92;917.05;20.00;67494.88;0.10;6412.01;Store
+2026-10-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;93;4622.32;10.00;386888.18;0.10;36754.38;Store
+2026-10-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;134;149.00;10.00;17969.40;1.00;17969.40;Online
+2026-10-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;110;499.00;0.00;54890.00;1.00;54890.00;Store
+2026-10-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;108;399.00;0.00;43092.00;1.00;43092.00;Online
+2026-10-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;91;449.00;0.00;40859.00;1.00;40859.00;Store
+2026-10-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;88;399.00;0.00;35112.00;1.00;35112.00;Online
+2026-10-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;74;899.00;0.00;66526.00;1.00;66526.00;Store
+2026-10-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;90;99.00;0.00;8910.00;1.00;8910.00;Store
+2026-10-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;111;499.00;0.00;55389.00;1.00;55389.00;Store
+2026-10-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;204;1962.44;0.00;400337.76;0.08;32827.70;Store
+2026-10-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;157;6572.20;0.00;1031835.40;0.08;84610.50;Store
+2026-10-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;121;5255.12;10.00;572282.57;0.08;46927.17;Store
+2026-10-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;100;5913.66;0.00;591366.00;0.08;48492.01;Online
+2026-10-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;101;5255.12;0.00;530767.12;0.08;43522.90;Store
+2026-10-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;81;11840.49;20.00;767263.75;0.08;62915.63;Store
+2026-10-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;144;1303.90;0.00;187761.60;0.08;15396.45;Store
+2026-10-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;111;6572.20;0.00;729514.20;0.08;59820.16;Store
+2026-11-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;198;1474.32;0.00;291915.36;0.10;27731.96;Online
+2026-11-01;France;EUR;P002;Relaxed Fit Jeans;Denim;167;4937.47;0.00;824557.49;0.10;78332.96;Online
+2026-11-01;France;EUR;P003;Linen Blend Shirt;Shirts;136;3948.00;0.00;536928.00;0.10;51008.16;Store
+2026-11-01;France;EUR;P004;Knitted Cardigan;Knitwear;150;4442.74;5.00;633090.45;0.10;60143.59;Online
+2026-11-01;France;EUR;P005;Straight Leg Trousers;Trousers;141;3948.00;0.00;556668.00;0.10;52883.46;Store
+2026-11-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;97;8895.37;10.00;776565.80;0.10;73773.75;Online
+2026-11-01;France;EUR;P007;Ribbed Tank Top;Basics;175;979.58;0.00;171426.50;0.10;16285.52;Online
+2026-11-01;France;EUR;P008;Midi Summer Dress;Dresses;167;4937.47;10.00;742101.74;0.10;70499.67;Store
+2026-11-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;232;1756.63;10.00;366784.34;0.10;34844.51;Store
+2026-11-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;194;5882.95;5.00;1084227.69;0.10;103001.63;Online
+2026-11-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;195;4704.00;0.00;917280.00;0.10;87141.60;Store
+2026-11-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;145;5293.47;0.00;767553.15;0.10;72917.55;Store
+2026-11-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;163;4704.00;15.00;651739.20;0.10;61915.22;Store
+2026-11-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;126;10598.74;0.00;1335441.24;0.10;126866.92;Store
+2026-11-01;Germany;EUR;P007;Ribbed Tank Top;Basics;238;1167.16;5.00;263894.88;0.10;25070.01;Store
+2026-11-01;Germany;EUR;P008;Midi Summer Dress;Dresses;167;5882.95;10.00;884207.39;0.10;83999.70;Store
+2026-11-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;133;1380.21;15.00;156032.74;0.10;14823.11;Store
+2026-11-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;142;4622.32;5.00;623550.97;0.10;59237.34;Store
+2026-11-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;98;3696.00;5.00;344097.60;0.10;32689.27;Store
+2026-11-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;102;4159.16;0.00;424234.32;0.10;40302.26;Online
+2026-11-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;121;3696.00;0.00;447216.00;0.10;42485.52;Store
+2026-11-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;67;8327.58;20.00;446358.29;0.10;42404.04;Online
+2026-11-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;128;917.05;15.00;99775.04;0.10;9478.63;Online
+2026-11-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;102;4622.32;0.00;471476.64;0.10;44790.28;Store
+2026-11-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;234;149.00;0.00;34866.00;1.00;34866.00;Store
+2026-11-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;164;499.00;0.00;81836.00;1.00;81836.00;Store
+2026-11-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;115;399.00;0.00;45885.00;1.00;45885.00;Online
+2026-11-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;94;449.00;10.00;37985.40;1.00;37985.40;Store
+2026-11-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;139;399.00;5.00;52687.95;1.00;52687.95;Store
+2026-11-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;87;899.00;0.00;78213.00;1.00;78213.00;Store
+2026-11-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;118;99.00;5.00;11097.90;1.00;11097.90;Store
+2026-11-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;146;499.00;10.00;65568.60;1.00;65568.60;Store
+2026-11-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;285;1962.44;15.00;475401.09;0.08;38982.89;Online
+2026-11-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;151;6572.20;5.00;942782.09;0.08;77308.13;Store
+2026-11-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;116;5255.12;0.00;609593.92;0.08;49986.70;Online
+2026-11-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;157;5913.66;0.00;928444.62;0.08;76132.46;Store
+2026-11-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;131;5255.12;0.00;688420.72;0.08;56450.50;Store
+2026-11-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;88;11840.49;10.00;937766.81;0.08;76896.88;Online
+2026-11-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;167;1303.90;0.00;217751.30;0.08;17855.61;Store
+2026-11-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;138;6572.20;0.00;906963.60;0.08;74371.02;Store
+2026-12-01;France;EUR;P001;Classic Cotton T-Shirt;Basics;226;1474.32;0.00;333196.32;0.10;31653.65;Store
+2026-12-01;France;EUR;P002;Relaxed Fit Jeans;Denim;152;4937.47;0.00;750495.44;0.10;71297.07;Store
+2026-12-01;France;EUR;P003;Linen Blend Shirt;Shirts;121;3948.00;5.00;453822.60;0.10;43113.15;Store
+2026-12-01;France;EUR;P004;Knitted Cardigan;Knitwear;142;4442.74;0.00;630869.08;0.10;59932.56;Store
+2026-12-01;France;EUR;P005;Straight Leg Trousers;Trousers;157;3948.00;0.00;619836.00;0.10;58884.42;Store
+2026-12-01;France;EUR;P006;Lightweight Puffer Jacket;Outerwear;106;8895.37;0.00;942909.22;0.10;89576.38;Store
+2026-12-01;France;EUR;P007;Ribbed Tank Top;Basics;163;979.58;0.00;159671.54;0.10;15168.80;Store
+2026-12-01;France;EUR;P008;Midi Summer Dress;Dresses;109;4937.47;0.00;538184.23;0.10;51127.50;Online
+2026-12-01;Germany;EUR;P001;Classic Cotton T-Shirt;Basics;353;1756.63;0.00;620090.39;0.10;58908.59;Store
+2026-12-01;Germany;EUR;P002;Relaxed Fit Jeans;Denim;179;5882.95;0.00;1053048.05;0.10;100039.56;Online
+2026-12-01;Germany;EUR;P003;Linen Blend Shirt;Shirts;206;4704.00;0.00;969024.00;0.10;92057.28;Online
+2026-12-01;Germany;EUR;P004;Knitted Cardigan;Knitwear;156;5293.47;15.00;701914.12;0.10;66681.84;Store
+2026-12-01;Germany;EUR;P005;Straight Leg Trousers;Trousers;191;4704.00;0.00;898464.00;0.10;85354.08;Store
+2026-12-01;Germany;EUR;P006;Lightweight Puffer Jacket;Outerwear;115;10598.74;5.00;1157912.34;0.10;110001.67;Store
+2026-12-01;Germany;EUR;P007;Ribbed Tank Top;Basics;259;1167.16;0.00;302294.44;0.10;28717.97;Store
+2026-12-01;Germany;EUR;P008;Midi Summer Dress;Dresses;213;5882.95;20.00;1002454.68;0.10;95233.19;Store
+2026-12-01;Netherlands;EUR;P001;Classic Cotton T-Shirt;Basics;157;1380.21;0.00;216692.97;0.10;20585.83;Online
+2026-12-01;Netherlands;EUR;P002;Relaxed Fit Jeans;Denim;116;4622.32;0.00;536189.12;0.10;50937.97;Online
+2026-12-01;Netherlands;EUR;P003;Linen Blend Shirt;Shirts;96;3696.00;0.00;354816.00;0.10;33707.52;Store
+2026-12-01;Netherlands;EUR;P004;Knitted Cardigan;Knitwear;109;4159.16;0.00;453348.44;0.10;43068.10;Online
+2026-12-01;Netherlands;EUR;P005;Straight Leg Trousers;Trousers;114;3696.00;20.00;337075.20;0.10;32022.14;Online
+2026-12-01;Netherlands;EUR;P006;Lightweight Puffer Jacket;Outerwear;69;8327.58;0.00;574603.02;0.10;54587.29;Store
+2026-12-01;Netherlands;EUR;P007;Ribbed Tank Top;Basics;193;917.05;5.00;168141.12;0.10;15973.41;Store
+2026-12-01;Netherlands;EUR;P008;Midi Summer Dress;Dresses;97;4622.32;20.00;358692.03;0.10;34075.74;Online
+2026-12-01;Sweden;SEK;P001;Classic Cotton T-Shirt;Basics;212;149.00;0.00;31588.00;1.00;31588.00;Online
+2026-12-01;Sweden;SEK;P002;Relaxed Fit Jeans;Denim;179;499.00;0.00;89321.00;1.00;89321.00;Store
+2026-12-01;Sweden;SEK;P003;Linen Blend Shirt;Shirts;156;399.00;0.00;62244.00;1.00;62244.00;Store
+2026-12-01;Sweden;SEK;P004;Knitted Cardigan;Knitwear;108;449.00;0.00;48492.00;1.00;48492.00;Store
+2026-12-01;Sweden;SEK;P005;Straight Leg Trousers;Trousers;129;399.00;15.00;43750.35;1.00;43750.35;Online
+2026-12-01;Sweden;SEK;P006;Lightweight Puffer Jacket;Outerwear;69;899.00;20.00;49624.80;1.00;49624.80;Store
+2026-12-01;Sweden;SEK;P007;Ribbed Tank Top;Basics;161;99.00;5.00;15142.05;1.00;15142.05;Online
+2026-12-01;Sweden;SEK;P008;Midi Summer Dress;Dresses;118;499.00;10.00;52993.80;1.00;52993.80;Store
+2026-12-01;United Kingdom;GBP;P001;Classic Cotton T-Shirt;Basics;227;1962.44;0.00;445473.88;0.08;36528.86;Online
+2026-12-01;United Kingdom;GBP;P002;Relaxed Fit Jeans;Denim;160;6572.20;10.00;946396.80;0.08;77604.54;Online
+2026-12-01;United Kingdom;GBP;P003;Linen Blend Shirt;Shirts;171;5255.12;0.00;898625.52;0.08;73687.29;Store
+2026-12-01;United Kingdom;GBP;P004;Knitted Cardigan;Knitwear;153;5913.66;5.00;859550.48;0.08;70483.14;Store
+2026-12-01;United Kingdom;GBP;P005;Straight Leg Trousers;Trousers;146;5255.12;0.00;767247.52;0.08;62914.30;Online
+2026-12-01;United Kingdom;GBP;P006;Lightweight Puffer Jacket;Outerwear;92;11840.49;0.00;1089325.08;0.08;89324.66;Store
+2026-12-01;United Kingdom;GBP;P007;Ribbed Tank Top;Basics;260;1303.90;0.00;339014.00;0.08;27799.15;Store
+2026-12-01;United Kingdom;GBP;P008;Midi Summer Dress;Dresses;192;6572.20;0.00;1261862.40;0.08;103472.72;Store
